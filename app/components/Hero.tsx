@@ -115,7 +115,7 @@ export default function Hero() {
           </div>
 
           {/* Right — stacked cards */}
-          <div className="relative hidden lg:block">
+          <div className="relative hidden lg:flex justify-center">
             {/* Main card */}
             <div className="relative z-10 bg-[#0f2040]/80 backdrop-blur-xl border border-white/10 rounded-3xl p-8 glow">
               <div className="text-xs text-white/40 mb-4 font-medium tracking-widest uppercase">Top Programmes 2026</div>
@@ -146,7 +146,7 @@ export default function Hero() {
             </div>
 
             {/* Floating badge */}
-            <div className="absolute -top-4 -right-4 bg-[#f5a623] text-[#0a1628] font-bold text-sm px-4 py-2 rounded-full shadow-lg">
+            <div className="absolute -top-6 -right-16 lg:right-0 bg-[#f5a623] text-[#0a1628] font-bold text-sm px-4 py-2 rounded-full shadow-lg">
               UGC Approved ✓
             </div>
 
